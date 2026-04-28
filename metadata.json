@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Grooves",
+  "description": "A dark neon-styled application that combines a playable Snake game with a background music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
